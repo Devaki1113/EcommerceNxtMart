@@ -197,7 +197,7 @@ f-frame {
 .category-type {
   width: 174px;
   height: 67px;
-   cursor: pointer;
+  cursor: pointer;
   background-color: transparent;
   border: none;
   outline: none;
