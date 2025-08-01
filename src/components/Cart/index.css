@@ -1,0 +1,117 @@
+.cartFirst {
+  width: 1104px;
+  height: 622px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.checkoutDesign {
+  width: 134px;
+  height: 42px;
+  border: 1px solid #088c03;
+  background-color: #088c03;
+  color: white;
+  cursor: pointer;
+  gap: 8px;
+  padding-top: 12px;
+  padding-right: 24px;
+  padding-bottom: 12px;
+  padding-left: 24px;
+  border-radius: 8px;
+  border-width: 1px;
+  margin-left: 10px;
+}
+.d {
+  overflow-y: auto;
+  scrollbar-width: none;
+  border: 1px solid #d8d8d8;
+  width: 1104px;
+  margin-left: 200px;
+  border-radius: 16px;
+  border-width: 1px;
+  padding: 8px;
+}
+.successbutton {
+  width: 204px;
+  cursor: pointer;
+  height: 44px;
+  border: 1px solid #088c03;
+  background-color: #088c03;
+  color: white;
+  gap: 8px;
+  padding-top: 12px;
+  padding-right: 24px;
+  padding-bottom: 12px;
+  padding-left: 24px;
+  border-radius: 8px;
+  border-width: 1px;
+}
+.imageSuccess {
+  width: 64px;
+  height: 64px;
+  margin-left: 80px;
+  border-width: 1px;
+  left: 124px;
+}
+.empty-cart {
+  margin-left: 650px;
+  margin-top: 100px;
+  color: #191919;
+}
+.im {
+  margin-left: 60px;
+}
+.paymentView {
+  width: 1104px;
+  height: 562px;
+  display: flex;
+  flex-direction: column;
+
+  margin-left: 1000px;
+  align-self: center;
+  gap: 16px;
+}
+.self {
+  display: flex;
+  align-self: flex-end;
+}
+.itemshead {
+  width: 76px;
+  height: 44px;
+  margin-left: 200px;
+}
+.cartSecond {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.cartThird {
+  width: 1088px;
+  height: 207px;
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+
+  padding-top: 36px;
+  padding-right: 40px;
+  padding-bottom: 36px;
+  padding-left: 40px;
+  border-radius: 16px;
+}
+.cartPage {
+  width: 1366px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+.cart-image {
+  width: 130px;
+  height: 135px;
+}
+.cartFourth {
+  width: 280px;
+  height: 135px;
+  display: flex;
+  gap: 8px;
+}

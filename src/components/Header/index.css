@@ -1,0 +1,41 @@
+
+  .header-main {
+    width: 100vw;
+    height: 146px;
+    display: flex;
+    justify-content: space-between;
+    opacity: 1;
+    padding-top: 16px;
+    padding-right: 80px;
+    padding-bottom: 16px;
+    padding-left: 80px;
+    background-color: #d8d8d833;
+  }
+  .main-card {
+    width: 1208px;
+    height: 85px;
+    display: flex;
+
+    opacity: 1;
+  }
+  .right-content {
+    width: 222;
+    height: 28;
+
+    opacity: 1;
+    gap: 32px;
+    display: flex;
+  }
+
+  .logout-style {
+    width: 78;
+    height: 28;
+
+    gap: 4px;
+    display: flex;
+  }
+
+.li-style {
+  list-style-type: none;
+}
+

@@ -1,0 +1,35 @@
+.notfound-head {
+  
+  height: 32px;
+  color: #191919;
+  text-align: center;
+}
+.notfound-para {
+  width: 442px;
+  height: 24px;
+  color: #191919cc;
+}
+.sub-notfound {
+  width: 442px;
+  height: 80px;
+  display: flex;
+  flex-direction: column;
+   align-items: center;
+  gap: 32px;
+
+top: 490.76px;
+left: 462px;
+
+}
+.notfound-page {
+  width: 1366px;
+  height: 768px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.notfound-subpage {
+  width: 442px;
+  height: 373.51776123046875px;
+}
